@@ -14,7 +14,7 @@ pandas==2.1.4
 scipy==1.11.4
 
 # HTTP client (LM Studio API, OpenAI-compat providers, NVD queries)
-requests==2.31.0
+requests==2.33.0
 
 # AI provider SDKs (optional — only needed for specific providers)
 anthropic>=0.28.0          # required only when AI_PROVIDER=anthropic
