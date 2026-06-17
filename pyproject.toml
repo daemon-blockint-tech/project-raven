@@ -44,7 +44,7 @@ dependencies = [
     "elasticsearch==8.11.1",
     "networkx==3.2.1",
     "scapy==2.5.0",
-    "cryptography==41.0.7",
+    "cryptography==48.0.1",
     "pyjwt==2.8.0",
     "python-multipart==0.0.6",
 ]
