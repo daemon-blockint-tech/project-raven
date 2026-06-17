@@ -46,7 +46,7 @@ dependencies = [
     "scapy==2.5.0",
     "cryptography==41.0.7",
     "pyjwt==2.8.0",
-    "python-multipart==0.0.6",
+    "python-multipart==0.0.31",
 ]
 
 [project.scripts]
