@@ -35,7 +35,7 @@ dependencies = [
     "pymetasploit3==1.0.5",
     "celery==5.3.6",
     "redis==5.0.1",
-    "kafka-python==2.0.2",
+    "kafka-python==2.3.2",
     "psycopg2-binary==2.9.9",
     "sqlalchemy==2.0.25",
     "alembic==1.13.1",
