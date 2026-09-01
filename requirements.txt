@@ -43,7 +43,7 @@ volatility3>=2.5.0         # VolatilityAdapter python package
 # Data Processing
 celery==5.3.6
 redis==5.0.1
-kafka-python==2.0.2
+kafka-python==2.3.2
 
 # Database
 psycopg2-binary==2.9.9
